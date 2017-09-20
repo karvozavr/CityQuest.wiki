@@ -18,7 +18,7 @@
 
 
 ## Состав команды 
-+ Юрий Парадовский (Server programmer)
-+ Василий Алферов (Full stack developer)
++ Василий Алферов (Web developer)
 + Дмитрий Абрамов (Android developer)
++ Юрий Парадовский (Server programmer)
 
