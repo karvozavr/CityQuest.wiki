@@ -3,11 +3,6 @@
 ## Описание
 Сервис для создания и прохождения городских квестов с использованием мобильного приложения и GPS.
 
-## UI draft
-![](https://github.com/karvozavr/CityQuest/blob/master/Wiki/UI_draft_02.png)
-
-![](https://github.com/karvozavr/CityQuest/blob/master/Wiki/UI_draft_01.png)
-
 
 ## Особенности и возможности 
 * Пользователи выбирают квесты из открытой библиотеки и проходят их.
