@@ -1,5 +1,5 @@
 Выкачать ветку `dev`.
 
->$cd CityQuest
+>cd CityQuest
 >
->$./gradlew assembleDebug
+>./gradlew assembleDebug
