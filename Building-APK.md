@@ -1,4 +1,4 @@
-Выкачать репозиторий. 
-Перейти в ветку `dev`.
+Выкачать ветку `dev`.
+
 `$cd CityQuest`
 `$./gradlew assembleDebug`
